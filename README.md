@@ -50,3 +50,10 @@ python -m pytest -v
 - Initial source: ITviec
 - Offline fixture development
 - Live crawling disabled
+
+- [x] Phase 1 - Project Initialization
+- [x] Phase 2 - Docker & Docker Compose
+- [ ] Phase 3 - MinIO Setup
+- [ ] Phase 4 - Apache Airflow Setup
+- [ ] Phase 5 - Infrastructure Integration
+- [ ] Phase 6 - Crawler Implementation

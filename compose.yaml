@@ -1,0 +1,21 @@
+name: crawler-platform
+
+services:
+  crawler:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: crawler-platform:0.1.0
+    env_file:
+      - .env
+    volumes:
+      - crawler-state:/app/var/state
+    networks:
+      - crawler-network
+
+volumes:
+  crawler-state:
+
+networks:
+  crawler-network:
+    driver: bridge
