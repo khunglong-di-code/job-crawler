@@ -410,7 +410,7 @@ lại vào hàng đợi. Các DAG hiện không tự bật `--recover`.
 
 ### 3.12 Cấu hình DAG và giao tiếp giữa các task
 
-[Định nghĩa DAG](../dags/crawl_itviec_daily.py) dùng một hàm tạo chung.
+[Định nghĩa DAG](../dags/crawler_dags.py) dùng một hàm tạo chung.
 Nguồn chỉ được tạo DAG khi tìm thấy profile live đang bật.
 
 | Thuộc tính | Daily | Backfill |
@@ -513,7 +513,7 @@ Không đưa khóa, token hoặc dữ liệu thô vào Git.
 | Nội dung | Vị trí |
 |---|---|
 | Cài đặt và hướng dẫn chạy | [README](../README.md) |
-| Lịch, điều kiện chạy và quan hệ giữa các task | [DAG Airflow](../dags/crawl_itviec_daily.py) |
+| Lịch, điều kiện chạy và quan hệ giữa các task | [DAG Airflow](../dags/crawler_dags.py) |
 | Tham số của từng nguồn | [Daily](../configs/live/) · [Backfill](../configs/backfill/) |
 | Thu thập và điều kiện dừng | [Engine](../src/crawler/core/engine.py) |
 | Quy tắc xác minh | [Verdict](../src/crawler/core/verdict.py) |

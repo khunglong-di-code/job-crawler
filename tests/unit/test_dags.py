@@ -16,7 +16,7 @@ from crawler.config import load_source_profile
 from crawler.models import CrawlBudget
 
 DAGS = Path(__file__).resolve().parents[2] / "dags"
-DAG_FILE = DAGS / "crawl_itviec_daily.py"
+DAG_FILE = DAGS / "crawler_dags.py"
 
 
 # The file is valid Python.

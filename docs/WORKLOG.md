@@ -4,6 +4,12 @@ Newest entries first. Every task adds an entry before it is reported as done
 (see section 9 of `AGENT.md`): problem, what changed and why, how it was
 verified, what is left, what to check first.
 
+## 2026-12-19 · Rename shared DAG file
+
+- The ITviec filename obscured multi-source daily and backfill generation. Renamed it to dags/crawler_dags.py and updated tests/unit/test_dags.py and docs/SYSTEM_DESIGN.md links. Historical reports retain the original path.
+- cmp against HEAD confirmed identical DAG code. Initial tests lacked python on the subprocess PATH. After activating .venv, python -m pytest tests/unit/test_dags.py -q -rs -p no:cacheprovider passed 19 and skipped one because Airflow is absent.
+- Check DAG discovery in Airflow after deployment. No services started.
+
 ## 2026-12-19 · Daily and backfill results
 
 - Updated root SYSTEM_DESIGN.md sections 1.2 and 1.4 with live status and separate daily and backfill outcomes.
