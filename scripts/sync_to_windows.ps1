@@ -33,7 +33,7 @@ foreach ($folder in @("src", "configs")) {
     Copy-CrawlerFiles (Join-Path $source $folder) (Join-Path $target $folder) @("/MIR")
 }
 Copy-CrawlerFiles (Join-Path $source "scripts") (Join-Path $target "scripts") @("/E")
-Copy-CrawlerFiles $source $target @("pyproject.toml", "README.md")
+Copy-CrawlerFiles $source $target @("pyproject.toml")
 
 Push-Location -LiteralPath $target
 try {
@@ -45,5 +45,5 @@ try {
 finally {
     Pop-Location
 }
-Write-Host "Synced src, configs, scripts, pyproject.toml and README.md to $target."
+Write-Host "Synced src, configs, scripts, pyproject.toml to $target."
 exit 0

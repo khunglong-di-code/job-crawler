@@ -4,7 +4,7 @@
 FROM apache/airflow:3.4.1
 
 # Package metadata and code, installed like a normal Python package.
-COPY --chown=airflow:0 pyproject.toml README.md /opt/crawler/
+COPY --chown=airflow:0 pyproject.toml /opt/crawler/
 COPY --chown=airflow:0 src/ /opt/crawler/src/
 RUN pip install --no-cache-dir /opt/crawler
 

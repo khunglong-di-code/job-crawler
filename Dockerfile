@@ -8,7 +8,7 @@ WORKDIR /app
 COPY requirements.lock.txt .
 RUN python -m pip install --no-cache-dir -r requirements.lock.txt
 
-COPY pyproject.toml README.md ./
+COPY pyproject.toml ./
 COPY src/ ./src/
 COPY configs/ ./configs/
 
