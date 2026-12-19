@@ -1,0 +1,912 @@
+{
+  "meta": {
+    "code": 200,
+    "message": "Success",
+    "nbHits": 541,
+    "page": 10,
+    "nbPages": 11,
+    "hitsPerPage": 50,
+    "totalJobsText": "100+",
+    "searchId": "a3aea57e-b84a-4b69-ad70-e65910b90d44",
+    "preferenceSource": "none"
+  },
+  "data": [
+    {
+      "jobId": 2124429,
+      "jobTitle": "Real-Time Analytics (Data Analyst & Workforce Management)",
+      "jobUrl": "https://www.vietnamworks.com/real-time-analytics-data-analyst-workforce-management-1795599919869719342-2124429-jv",
+      "userId": 2221710,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/fa/11155573.png",
+      "companyUrl": "",
+      "alias": "real-time-analytics-data-analyst-workforce-management-1795599919869719342",
+      "createdOn": "2026-10-27T17:34:02+07:00",
+      "approvedOn": "2026-12-03T13:16:35+07:00",
+      "approvedOnText": "Đăng lại 11 ngày trước",
+      "prettyApprovedOn": "11 ngày trước",
+      "expiredOn": "2027-01-02T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "MiTek Việt Nam",
+      "companyId": 98207,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": false,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p><strong>About the Role</strong></p><p>The role performs in the workforce and operational data analysis by collecting, validating, analysing, and interpreting key metrics such as workload volumes, customer demand, service levels, adherence, and operational performance to support data-driven decision making, workforce optimisation, and service quality outcomes. This role is suited to individuals who enjoy working with data,...",
+      "jobRequirement": "<ul><li>Bachelor’s degree or Associate Degree in Data Analytics, Information Systems, or a related field.</li><li>A minimum of<strong> 2 year of experience in Workforce Management, Real-Time Analysis, Scheduling</strong>, <strong>Planning</strong>, or a related operational role is required.</li><li>Previous <strong>experience as a Real-Time Analyst or within a Workforce Management team </strong>is highly desirable.</li><li>Experience in roster creation, schedule management, and...",
+      "jobLevelId": 5,
+      "languageSelectedId": 2,
+      "redirectTo": "",
+      "requiredCoverLetter": 2,
+      "salary": 0,
+      "salaryMax": 0,
+      "salaryMin": 0,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 1010774,
+          "skillWeight": 0,
+          "skillName": "Excel Skills"
+        },
+        {
+          "skillId": 144805,
+          "skillWeight": 0,
+          "skillName": "Workforce Management"
+        },
+        {
+          "skillId": 119936,
+          "skillWeight": 0,
+          "skillName": "Roster Planning"
+        },
+        {
+          "skillId": 1686196,
+          "skillWeight": 0,
+          "skillName": "Contact Centre Performance Monitoring"
+        },
+        {
+          "skillId": 1010772,
+          "skillWeight": 0,
+          "skillName": "Analytical Problem Solving"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "<p>13th-month bonus, year-end performance bonus</p>"
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "<p>PVI insurance, full social insurance, 24/7 accident insurance, annual health check-ups</p>"
+        },
+        {
+          "benefitId": 3,
+          "benefitIconName": "fa-file-image-o",
+          "benefitName": "Paid Leave",
+          "benefitNameVI": "Nghỉ phép có lương",
+          "benefitValue": "<p>12 annual leave days, Christmas holiday</p>"
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "<p>English courses, LinkedIn Learning, MiTek University, overseas training opportunities</p>"
+        },
+        {
+          "benefitId": 5,
+          "benefitIconName": "fa-trophy",
+          "benefitName": "Awards",
+          "benefitNameVI": "Giải thưởng",
+          "benefitValue": "<p>Recognition of Achievements &amp; Contributions: Employee of the Month/Year, Platinum Star Award, VIP trip for employees with 3 years of service, Awards for 10 or 15 years of service</p>"
+        },
+        {
+          "benefitId": 15,
+          "benefitIconName": "fa-check-square-o",
+          "benefitName": "Others",
+          "benefitNameVI": "Khác",
+          "benefitValue": "<p>Free diverse lunch options, team-building activities, sports clubs (Badminton, Football, Swimming, Modern Dance, Yoga, Esports, Gym)</p>"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 227875,
+          "addressId": 137908,
+          "cityId": 29,
+          "districtId": 0,
+          "address": "Tòa nhà A5, Lô số A5, Khu E-Office, đường Sáng Tạo, Khu chế xuất Tân Thuận",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Ho Chi Minh",
+          "cityNameVI": "Hồ Chí Minh"
+        }
+      ],
+      "address": "A5 Building, Parcel A5, E-Office Park, Sang Tao Street, Tan Thuan EPZ, Tan Thuan Ward, Ho Chi Minh City, Vietnam",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 13,
+          "industryV3Name": "Construction Engineering/Infrastructure",
+          "industryV3NameVI": "Kỹ thuật xây dựng/Cơ sở hạ tầng"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 27,
+        "jobFunctionV3Name": "Data Engineer/Data Analyst/AI",
+        "jobFunctionV3NameVI": "Data Engineer/Data Analyst/AI"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Tiếng Anh",
+      "languageSelected": "English",
+      "simpleServices": null,
+      "services": [
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-11-01T06:53:21+07:00",
+          "expiredOn": "2027-01-02T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "Thương lượng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-11-25T18:00:00+07:00",
+          "serviceCode": "RJ"
+        },
+        {
+          "refreshOn": "2026-12-27T18:00:00+07:00",
+          "serviceCode": ""
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": false,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": false,
+      "onlineOn": "2026-12-03T13:16:35+07:00",
+      "onlineOnText": "Đăng lại 11 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "11 ngày trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "1970-01-01T07:00:00",
+      "priorityOrderText": "Đăng lại 11 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 0,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "VND",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": false,
+      "summary": null,
+      "applicantSignal": {
+        "value": "null",
+        "badge": "",
+        "color": ""
+      },
+      "isRefreshJob": true,
+      "isReposted": true,
+      "exposureStatus": "above_target",
+      "exposureStatusUpdatedOn": "2026-12-15T11:53:16+07:00",
+      "isTopPriorityV4": false,
+      "topPriorityType": [
+        "no_tp"
+      ],
+      "topPriorityTypeV2": [
+        "no_tp"
+      ],
+      "exposureStatusV2": "above_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T11:53:16+07:00",
+      "jobPriceVnd": 3660000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2126683,
+      "jobTitle": "Data Processing Executive ( Finance Background )",
+      "jobUrl": "https://www.vietnamworks.com/data-processing-executive-finance-background-1793592204478627996-2126683-jv",
+      "userId": 1527671,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/61/11125259.png",
+      "companyUrl": "",
+      "alias": "data-processing-executive-finance-background-1793592204478627996",
+      "createdOn": "2026-11-02T11:03:01+07:00",
+      "approvedOn": "2026-12-03T09:47:06+07:00",
+      "approvedOnText": "Đăng lại 12 ngày trước",
+      "prettyApprovedOn": "12 ngày trước",
+      "expiredOn": "2027-01-02T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Fiingroup",
+      "companyId": 62665,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": true,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<ul><li>Thu thập, nhập, xuất và quản lý các tập dữ liệu lớn từ đa dạng các nguồn khác nhau.</li><li>Thực hiện kiểm tra chất lượng dữ liệu; phát hiện và xử lý các vấn đề như dữ liệu không nhất quán, trùng lặp hoặc thiếu sót.</li><li>Xây dựng và duy trì hệ thống từ điển dữ...",
+      "jobRequirement": "<ul><li>Tốt nghiệp Cử nhân chuyên ngành Toán học, Thống kê, Kinh tế, Tài chính, Kiểm toán, Kế toán hoặc các lĩnh vực liên quan.</li><li>Kiến thức vững vàng về các công cụ quản lý dữ liệu (Excel, SQL).</li><li>Có khả năng phân tích và làm việc với các tập dữ liệu lớn.</li><li>Cẩn thận, tỉ mỉ và...",
+      "jobLevelId": 1,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 800,
+      "salaryMax": 800,
+      "salaryMin": 500,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 1011790,
+          "skillWeight": 100,
+          "skillName": "Data processing"
+        },
+        {
+          "skillId": 1574195,
+          "skillWeight": 100,
+          "skillName": "Data mapping"
+        },
+        {
+          "skillId": 1101565,
+          "skillWeight": 100,
+          "skillName": "Data Management Skills"
+        },
+        {
+          "skillId": 721226,
+          "skillWeight": 100,
+          "skillName": "Finance"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "14 - 16 Annual Paid Leave"
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "Bao Viet Health Care"
+        },
+        {
+          "benefitId": 9,
+          "benefitIconName": "fa-plane",
+          "benefitName": "Travel Opportunities",
+          "benefitNameVI": "Cơ hội du lịch",
+          "benefitValue": "Competitive Salary & Bonus"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 255900,
+          "addressId": 159646,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "Tầng 10, Toà nhà Peakview Tower, số 36 phố Hoàng Cầu, Phường Ô Chợ Dừa, TP. Hà Nội, Việt Nam",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        }
+      ],
+      "address": "Level 10, Peakview Tower, 36 Hoang Cau, Dong Da, Ha Noi",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 19,
+          "industryV3Name": "Finance",
+          "industryV3NameVI": "Tài Chính"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 26,
+        "jobFunctionV3Name": "Database Administration",
+        "jobFunctionV3NameVI": "Quản Trị Cơ Sở Dữ Liệu"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Fresher/Entry level",
+      "jobLevelVI": "Mới Tốt Nghiệp",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": [
+        "isUrgentJobM"
+      ],
+      "services": [
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-11-02T11:03:24+07:00",
+          "expiredOn": "2027-01-02T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "$ 500-800 /tháng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "isMobileHotJob": true,
+      "isMobileTopJob": false,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": true,
+      "onlineOn": "2026-12-03T09:47:06+07:00",
+      "onlineOnText": "Đăng lại 12 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "12 ngày trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "1970-01-01T07:00:00",
+      "priorityOrderText": "Đăng lại 12 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 2,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": false,
+      "summary": null,
+      "applicantSignal": {
+        "value": "null",
+        "badge": "",
+        "color": ""
+      },
+      "isRefreshJob": false,
+      "isReposted": true,
+      "exposureStatus": "above_target",
+      "exposureStatusUpdatedOn": "2026-12-15T08:31:12+07:00",
+      "isTopPriorityV4": false,
+      "topPriorityType": [
+        "no_tp"
+      ],
+      "topPriorityTypeV2": [
+        "no_tp"
+      ],
+      "exposureStatusV2": "above_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T08:31:12+07:00",
+      "jobPriceVnd": 3920000,
+      "hasShuttle": false,
+      "shuttleCityIds": []
+    },
+    {
+      "jobId": 2137119,
+      "jobTitle": "Cloud/ System Engineer (có thể đi làm sau Tết)",
+      "jobUrl": "https://www.vietnamworks.com/cloud-system-engineer-co-the-di-lam-sau-tet-1796092547150219910-2137119-jv",
+      "userId": 2474147,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/9e/11024406.png",
+      "companyUrl": "",
+      "alias": "cloud-system-engineer-co-the-di-lam-sau-tet-1796092547150219910",
+      "createdOn": "2026-12-01T09:35:30+07:00",
+      "approvedOn": "2026-12-01T09:35:47+07:00",
+      "approvedOnText": "Đăng 14 ngày trước",
+      "prettyApprovedOn": "14 ngày trước",
+      "expiredOn": "2026-12-31T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Công Ty TNHH Viettel - CHT (Viettel Idc)",
+      "companyId": 113632,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": true,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p>Các nhiệm vụ chính:</p><p>1. Tham gia nghiên cứu các giải pháp công nghệ, thiết kế, triển khai hệ thống cho các sản phẩm, nhóm dịch vụ Cloud VMware;</p><p>2. Phối hợp với Product Manager (PM), Business Analyst (BA) và Software Developer theo mô hình Agile để phát triển, đưa ra thị trường các sản phẩm...",
+      "jobRequirement": "<p>1. Tốt nghiệp Đại học chuyên ngành Công nghệ Thông tin (CNTT), Khoa học Máy tính (KHMT), Điện tử Viễn thông (ĐTVT) hoặc tương đương;</p><p>2. Tối thiểu 3-5 năm kinh nghiệm triển khai/ vận hành hệ thống &amp; ưu tiên có kinh nghiệm nghiên cứu, phát triển, đóng gói sản phẩm;</p><p>2. Có kiến thức...",
+      "jobLevelId": 5,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 2500,
+      "salaryMax": 2500,
+      "salaryMin": 1000,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 8536,
+          "skillWeight": 100,
+          "skillName": "VMware Vcloud"
+        },
+        {
+          "skillId": 1014458,
+          "skillWeight": 100,
+          "skillName": "Docker"
+        },
+        {
+          "skillId": 519901,
+          "skillWeight": 100,
+          "skillName": "Microservices"
+        },
+        {
+          "skillId": 116906,
+          "skillWeight": 100,
+          "skillName": "Nghiên Cứu Sản Phẩm"
+        },
+        {
+          "skillId": 6956,
+          "skillWeight": 100,
+          "skillName": "OpenStack"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "Thưởng theo kết quả sản xuất kinh doanh."
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "Các chế độ phúc lợi xã hội theo quy định pháp luật như BHYT, BHXH, BHTN; bảo hiểm sức khỏe và bảo hiểm nhân thọ cho nhân sự xuất sắc."
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "Đào tạo nâng cao nghiệp vụ, kỹ năng để trở thành chuyên gia hàng đầu trong lĩnh vực."
+        },
+        {
+          "benefitId": 9,
+          "benefitIconName": "fa-plane",
+          "benefitName": "Travel Opportunities",
+          "benefitNameVI": "Cơ hội du lịch",
+          "benefitValue": "Du lịch, nghỉ mát."
+        },
+        {
+          "benefitId": 15,
+          "benefitIconName": "fa-check-square-o",
+          "benefitName": "Others",
+          "benefitNameVI": "Khác",
+          "benefitValue": "Hưởng mức thu nhập thuộc top các công ty hàng đầu trong lĩnh vực CNTT tại Việt Nam. Cơ hội phát triển nghề nghiệp theo 2 hướng: quản lý hoặc chuyên gia."
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 265361,
+          "addressId": 97607,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "Hà Nội",
+          "geoLoc": {
+            "lat": 21.027764,
+            "lon": 105.83416
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        },
+        {
+          "workingLocationId": 276891,
+          "addressId": 96410,
+          "cityId": 29,
+          "districtId": 0,
+          "address": "Ho Chi Minh",
+          "geoLoc": {
+            "lat": 10.823099,
+            "lon": 106.629664
+          },
+          "cityName": "Ho Chi Minh",
+          "cityNameVI": "Hồ Chí Minh"
+        }
+      ],
+      "address": "Tầng 16 - Hapulico Center Building - Số 1 Nguyễn Huy Tưởng - Quận Thanh Xuân - TP. Hà nội",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 25,
+          "industryV3Name": "IT Software/SaaS",
+          "industryV3NameVI": "Phần Mềm CNTT/Dịch vụ Phần mềm"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 32,
+        "jobFunctionV3Name": "System/Cloud/DevOps Engineer",
+        "jobFunctionV3NameVI": "System/Cloud/DevOps Engineer"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": null,
+      "services": [
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-12-01T09:35:47+07:00",
+          "expiredOn": "2026-12-31T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "$ 1,000-2,500 /tháng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "isMobileHotJob": true,
+      "isMobileTopJob": false,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": false,
+      "onlineOn": "2026-12-01T09:35:47+07:00",
+      "onlineOnText": "Đăng 14 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "14 ngày trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "1970-01-01T07:00:00",
+      "priorityOrderText": "Đăng 14 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 0,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 3,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": false,
+      "summary": null,
+      "applicantSignal": {
+        "value": "null",
+        "badge": "",
+        "color": ""
+      },
+      "isRefreshJob": false,
+      "isReposted": false,
+      "exposureStatus": "reach_target",
+      "exposureStatusUpdatedOn": "2026-12-15T09:47:14+07:00",
+      "isTopPriorityV4": false,
+      "topPriorityType": [
+        "no_tp"
+      ],
+      "topPriorityTypeV2": [
+        "no_tp"
+      ],
+      "exposureStatusV2": "above_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T09:47:14+07:00",
+      "jobPriceVnd": 2400000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2133364,
+      "jobTitle": "[HCM/BinhDuong] IT Helpdesk",
+      "jobUrl": "https://www.vietnamworks.com/hcm-binhduong-it-helpdesk-1795087453815167060-2133364-jv",
+      "userId": 182199,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/ee/11272016.png",
+      "companyUrl": "",
+      "alias": "hcm-binhduong-it-helpdesk-1795087453815167060",
+      "createdOn": "2026-11-19T18:23:59+07:00",
+      "approvedOn": "2026-11-19T18:24:13+07:00",
+      "approvedOnText": "Đăng 25 ngày trước",
+      "prettyApprovedOn": "25 ngày trước",
+      "expiredOn": "2026-12-19T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Navigos Search",
+      "companyId": 751,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": false,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p><strong>Job Overview</strong></p><p>The IT Specialist is responsible for ensuring stable, secure, and efficient IT operations across the organization&#39;s local business operations. This role serves as the primary IT contact for employees in Vietnam, handling end-user support, infrastructure management, IT security compliance, and coordination with regional IT teams and external service providers.</p><p>The position provides IT support...",
+      "jobRequirement": "<p><strong>1. Educational Background</strong></p><ul><li>Diploma or Bachelor&#39;s degree in Information Technology, Computer Science, or a related field.</li><li>Preference for candidates with an academic background in Network Administration, System Administration, or IT Infrastructure.</li><li>Relevant professional certifications (e.g. CompTIA A+, Network+, Microsoft certifications) are an advantage.</li></ul><p></p><p><strong>2. Experiences</strong></p><ul><li>At least 3 years of experience in IT Support, IT Infrastructure, Network Administration, or...",
+      "jobLevelId": 5,
+      "languageSelectedId": 2,
+      "redirectTo": "",
+      "requiredCoverLetter": 2,
+      "salary": 0,
+      "salaryMax": 0,
+      "salaryMin": 0,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 734973,
+          "skillWeight": 100,
+          "skillName": "Windows Server 2016"
+        },
+        {
+          "skillId": 1693521,
+          "skillWeight": 100,
+          "skillName": "Cisco Meraki And Catalyst Switches"
+        },
+        {
+          "skillId": 1237326,
+          "skillWeight": 100,
+          "skillName": "Pfsense"
+        },
+        {
+          "skillId": 1696826,
+          "skillWeight": 100,
+          "skillName": "Microsoft Entra Id And Intune"
+        },
+        {
+          "skillId": 1010902,
+          "skillWeight": 100,
+          "skillName": "communication"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "<p>13th-month salary</p><p></p>"
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "<p>Full-salary social insurance</p><p>Bao Viet health insurance for employee and 3 family members</p>"
+        },
+        {
+          "benefitId": 3,
+          "benefitIconName": "fa-file-image-o",
+          "benefitName": "Paid Leave",
+          "benefitNameVI": "Nghỉ phép có lương",
+          "benefitValue": "<p>15 days annual leave + 5 days sick leave</p>"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 275006,
+          "addressId": 172937,
+          "cityId": 29,
+          "districtId": 0,
+          "address": "Binh Thanh District, HCMC",
+          "geoLoc": {
+            "lat": 10.813511,
+            "lon": 106.702825
+          },
+          "cityName": "Ho Chi Minh",
+          "cityNameVI": "Hồ Chí Minh"
+        },
+        {
+          "workingLocationId": 275911,
+          "addressId": 173483,
+          "cityId": 11,
+          "districtId": 0,
+          "address": "Binh Duong Production Site, Vietnam",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Binh Duong",
+          "cityNameVI": "Bình Dương"
+        }
+      ],
+      "address": "HCMC",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 20,
+          "industryV3Name": "FMCG",
+          "industryV3NameVI": "Hàng tiêu dùng"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 31,
+        "jobFunctionV3Name": "IT Support/Help Desk",
+        "jobFunctionV3NameVI": "IT Support/Help Desk"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Tiếng Anh",
+      "languageSelected": "English",
+      "simpleServices": [
+        "isHeadhunt"
+      ],
+      "services": null,
+      "prettySalary": "Thương lượng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "isMobileHotJob": false,
+      "isMobileTopJob": false,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": false,
+      "onlineOn": "2026-11-19T18:24:13+07:00",
+      "onlineOnText": "Đăng 25 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "25 ngày trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "1970-01-01T07:00:00",
+      "priorityOrderText": "Đăng 25 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 0,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": false,
+      "summary": null,
+      "applicantSignal": {
+        "value": "null",
+        "badge": "",
+        "color": ""
+      },
+      "isRefreshJob": false,
+      "isReposted": false,
+      "exposureStatus": "above_target",
+      "exposureStatusUpdatedOn": "2026-12-15T11:00:33+07:00",
+      "isTopPriorityV4": false,
+      "topPriorityType": [
+        "no_tp"
+      ],
+      "topPriorityTypeV2": [
+        "no_tp"
+      ],
+      "exposureStatusV2": "above_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T11:00:33+07:00",
+      "jobPriceVnd": 2170000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    }
+  ]
+}

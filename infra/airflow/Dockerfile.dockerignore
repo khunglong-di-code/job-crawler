@@ -1,0 +1,18 @@
+# Build context rules for infra/airflow/Dockerfile (replaces the root .dockerignore).
+.git/
+.venv/
+.vscode/
+.env
+.env.*
+**/__pycache__/
+**/*.egg-info/
+.pytest_cache/
+var/
+logs/
+scratch/
+build/
+dist/
+tests/unit/
+tests/integration/
+tests/regression/
+dags/

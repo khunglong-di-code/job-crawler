@@ -1,0 +1,31 @@
+# Extra settings for the official Airflow compose file (docker-compose.yaml).
+# Docker Compose merges this file automatically when it sits next to it.
+#
+# Only the worker runs the crawler task, so only it is changed here.
+
+services:
+  airflow-worker:
+    # Project settings (MinIO keys, bucket) come from the repository .env.
+    env_file:
+      - ../../.env
+    environment:
+      # Inside Docker, MinIO is reachable by its service name and port.
+      MINIO_ENDPOINT: minio:9000
+      MINIO_SECURE: "false"
+      # SQLite state is kept on the host so it survives container restarts.
+      SQLITE_DB_PATH: /opt/airflow/state/crawler.db
+      CRAWLER_MODE: live
+      AGENT_URL: http://host.docker.internal:8765
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ../../var/state:/opt/airflow/state
+    networks:
+      - default
+      - crawler
+
+networks:
+  # The network created by the repository compose.yaml (project crawler-platform).
+  crawler:
+    external: true
+    name: crawler-platform_crawler-network

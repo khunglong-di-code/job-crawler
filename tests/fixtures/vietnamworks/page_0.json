@@ -1,0 +1,1073 @@
+{
+  "meta": {
+    "code": 200,
+    "message": "Success",
+    "nbHits": 541,
+    "page": 0,
+    "nbPages": 11,
+    "hitsPerPage": 50,
+    "totalJobsText": "100+",
+    "searchId": "827dc97d-6999-40a3-935b-bfa733b10af7",
+    "preferenceSource": "none"
+  },
+  "data": [
+    {
+      "jobId": 2132569,
+      "jobTitle": "IT Service Management Lead",
+      "jobUrl": "https://www.vietnamworks.com/it-service-management-lead-1794976332032556461-2132569-jv",
+      "userId": 6166682,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/1a/11046976.png",
+      "companyUrl": "",
+      "alias": "it-service-management-lead-1794976332032556461",
+      "createdOn": "2026-11-18T11:19:08+07:00",
+      "approvedOn": "2026-11-18T11:32:12+07:00",
+      "approvedOnText": "Đăng 27 ngày trước",
+      "prettyApprovedOn": "27 ngày trước",
+      "expiredOn": "2026-12-18T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "One Mount",
+      "companyId": 321984,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": false,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p><strong>MỤC TIÊU CÔNG VIỆC</strong></p><p>Chịu trách nhiệm định hình, thiết kế và dẫn dắt việc triển khai mô hình quản trị dịch vụ CNTT (IT Service Management Operating Model) trên quy mô toàn Group, đảm bảo hệ thống dịch vụ CNTT được quản trị thống nhất, có khả năng mở rộng, kiểm soát chất lượng...",
+      "jobRequirement": "<p><strong>Học vấn</strong></p><ul><li>Tốt nghiệp Đại học trở lên chuyên ngành Công nghệ thông tin, Hệ thống thông tin, Khoa học máy tính hoặc các chuyên ngành liên quan.</li></ul><p><strong>Kinh nghiệm: </strong></p><ul><li>Có tối thiểu 10 năm kinh nghiệm trong lĩnh vực IT Service Management, IT Operations, IT Service Delivery hoặc IT Governance.</li><li>Có kinh nghiệm dẫn dắt thiết...",
+      "jobLevelId": 7,
+      "languageSelectedId": 0,
+      "redirectTo": "",
+      "requiredCoverLetter": 2,
+      "salary": 0,
+      "salaryMax": 0,
+      "salaryMin": 0,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 75049,
+          "skillWeight": 0,
+          "skillName": "ITIL"
+        },
+        {
+          "skillId": 995416,
+          "skillWeight": 0,
+          "skillName": "IT Service Management"
+        },
+        {
+          "skillId": 12209,
+          "skillWeight": 0,
+          "skillName": "Lãnh Đạo"
+        },
+        {
+          "skillId": 937282,
+          "skillWeight": 0,
+          "skillName": "ITSM"
+        },
+        {
+          "skillId": 886,
+          "skillWeight": 0,
+          "skillName": "IT Operations"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "Lương tháng 13, thưởng doanh số hàng năm, thưởng dự án, thưởng doanh số (theo vị trí).\nThưởng Lễ Tết: 2.500.000 - 5.000.000 VND/năm."
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "Bảo hiểm xã hội, phí bảo hiểm PVI, khám sức khỏe định kỳ hàng năm."
+        },
+        {
+          "benefitId": 3,
+          "benefitIconName": "fa-file-image-o",
+          "benefitName": "Paid Leave",
+          "benefitNameVI": "Nghỉ phép có lương",
+          "benefitValue": "Phép năm: Tối đa 20 ngày/năm (theo cấp nhân sự)."
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "Nguồn học miễn phí trên các nền tảng Udemy, Coursera, O'relly; hội thảo nội bộ, tài trợ chứng nhận và Cố vấn độc quyền (C-level)."
+        },
+        {
+          "benefitId": 5,
+          "benefitIconName": "fa-trophy",
+          "benefitName": "Awards",
+          "benefitNameVI": "Giải thưởng",
+          "benefitValue": "Công nhận và khen thưởng ở cấp độ nhóm và Công ty."
+        },
+        {
+          "benefitId": 7,
+          "benefitIconName": "fa-laptop",
+          "benefitName": "Laptop",
+          "benefitNameVI": "Máy tính xách tay",
+          "benefitValue": "Máy tính xách tay, màn hình và các phương tiện/tài khoản/công cụ cần thiết khác cho công việc."
+        },
+        {
+          "benefitId": 10,
+          "benefitIconName": "fa-glass",
+          "benefitName": "Team Activities",
+          "benefitNameVI": "Hoạt động nhóm",
+          "benefitValue": "Teambuilding hàng quý/ hàng năm & các sự kiện nội bộ gắn kết."
+        },
+        {
+          "benefitId": 12,
+          "benefitIconName": "fa-coffee",
+          "benefitName": "Canteen",
+          "benefitNameVI": "Căn-tin",
+          "benefitValue": "Phụ cấp ăn trưa: 730.000đ/tháng."
+        },
+        {
+          "benefitId": 15,
+          "benefitIconName": "fa-check-square-o",
+          "benefitName": "Others",
+          "benefitNameVI": "Khác",
+          "benefitValue": "Xét tăng lương hàng năm và cơ hội thăng tiến.\nCon đường sự nghiệp đa dạng: Quản lý hoặc Chuyên gia và cơ hội điều chuyển nội bộ giữa các team.\nKhông gian làm việc mở và thúc đẩy cả sự tập trung cá nhân và các hoạt động làm việc theo nhóm; môi trường làm việc trẻ trung, năng động và hợp tác.\nKhu thư giãn: chơi game, bóng bàn, yoga, phòng tập thể dục, phòng tắm, sleep box."
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 264548,
+          "addressId": 166217,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "One Mount Building, Times City, số 458 Minh Khai, Vĩnh Tuy, Hà Nội",
+          "geoLoc": {
+            "lat": 20.99732,
+            "lon": 105.867235
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        }
+      ],
+      "address": "",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 25,
+          "industryV3Name": "IT Software/SaaS",
+          "industryV3NameVI": "Phần Mềm CNTT/Dịch vụ Phần mềm"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 30,
+        "jobFunctionV3Name": "IT Management",
+        "jobFunctionV3NameVI": "Quản Lý Công Nghệ Thông Tin"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Manager",
+      "jobLevelVI": "Trưởng phòng",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "",
+      "languageSelected": "",
+      "simpleServices": [
+        "isUrgentJobM"
+      ],
+      "services": [
+        {
+          "serviceCode": "TPM",
+          "startOn": "2026-11-18T11:32:12+07:00",
+          "expiredOn": "2026-12-18T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-11-18T11:32:12+07:00",
+          "expiredOn": "2026-12-18T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "TH",
+          "startOn": "2026-11-18T11:32:12+07:00",
+          "expiredOn": "2026-12-18T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "Thương lượng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-11-21T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-24T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-27T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-30T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-03T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-06T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-09T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-12T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-15T12:00:00+07:00",
+          "serviceCode": "RD"
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": true,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": true,
+      "onlineOn": "2026-12-15T12:00:00+07:00",
+      "onlineOnText": "Cập nhật hôm nay",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "28 phút trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "2026-12-15T12:00:00",
+      "priorityOrderText": "Cập nhật hôm nay",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 3,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "RD",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": true,
+      "summary": null,
+      "applicantSignal": {
+        "value": "null",
+        "badge": "",
+        "color": ""
+      },
+      "isRefreshJob": true,
+      "isReposted": false,
+      "exposureStatus": "low_target",
+      "exposureStatusUpdatedOn": "2026-12-15T07:49:28+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "low_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T07:49:28+07:00",
+      "jobPriceVnd": 17250000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2142183,
+      "jobTitle": "Trưởng Nhóm Chuyển Đổi Số/ Phát Triển Phần Mềm - Nhà máy Đông Anh (có xe đưa đón)",
+      "jobUrl": "https://www.vietnamworks.com/truong-nhom-chuyen-doi-so-phat-trien-phan-mem-nha-may-dong-anh-co-xe-dua-don-1797240699335865678-2142183-jv",
+      "userId": 1922244,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/ab/10767943.png",
+      "companyUrl": "",
+      "alias": "truong-nhom-chuyen-doi-so-phat-trien-phan-mem-nha-may-dong-anh-co-xe-dua-don-1797240699335865678",
+      "createdOn": "2026-12-14T16:31:20+07:00",
+      "approvedOn": "2026-12-14T16:31:39+07:00",
+      "approvedOnText": "Đăng 19 giờ trước",
+      "prettyApprovedOn": "19 giờ trước",
+      "expiredOn": "2027-01-13T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "TOTO Vietnam Co., Ltd",
+      "companyId": 82947,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": true,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p><strong>Địa điểm làm việc: </strong>Nhà máy Đông Anh - Lô F1 KCN Thăng Long, Đông Anh, Hà Nội <em>(có xe đưa đón)</em></p><p></p><p><strong>Mô tả công việc:</strong></p><p>- Tham gia định hướng và thúc đẩy, thực hiện các hoạt động chuyển đổi số trên toàn công ty</p><p>- Khảo sát, phân tích nghiệp vụ các phòng ban để...",
+      "jobRequirement": "<p>- Nam/ Nữ từ 24-35 tuổi, tốt nghiệp Đại học chuyên ngành Công nghệ thông tin, Kỹ thuật phần mềm, Hệ thống thông tin hoặc các ngành liên quan;</p><p>- Tối thiểu 3 năm kinh nghiệm ở vị trí tương đương</p><p>- Nắm vững kiến thức về ngôn ngữ lập trình C#, JavaScript, HTML, CSS và...",
+      "jobLevelId": 5,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 30000000,
+      "salaryMax": 30000000,
+      "salaryMin": 20000000,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 286,
+          "skillWeight": 100,
+          "skillName": "C#"
+        },
+        {
+          "skillId": 1014487,
+          "skillWeight": 100,
+          "skillName": "SQL Server"
+        },
+        {
+          "skillId": 1120582,
+          "skillWeight": 100,
+          "skillName": "Restful Api"
+        },
+        {
+          "skillId": 1707017,
+          "skillWeight": 100,
+          "skillName": "Php/Mysql/Postgresql"
+        },
+        {
+          "skillId": 989172,
+          "skillWeight": 100,
+          "skillName": "Phân Tích Nghiệp Vụ"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "<p>Thưởng 2 lần/năm (Tết Âm lịch &amp; Kỷ niệm ngày thành lập Công ty)</p>"
+        },
+        {
+          "benefitId": 3,
+          "benefitIconName": "fa-file-image-o",
+          "benefitName": "Paid Leave",
+          "benefitNameVI": "Nghỉ phép có lương",
+          "benefitValue": "<p>Bảo hiểm 24h + 15 ngày phép/ năm + 3 kỳ nghỉ lễ lớn (&gt;7 ngày/kỳ)</p>"
+        },
+        {
+          "benefitId": 11,
+          "benefitIconName": "fa-cab",
+          "benefitName": "Transportation",
+          "benefitNameVI": "Xe đưa đón",
+          "benefitValue": "<p>Có xe đưa đón</p>"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 278132,
+          "addressId": 174827,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "Nhà máy Đông Anh - Lô F1 KCN Thăng Long, Đông Anh, Hà Nội",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        }
+      ],
+      "address": "Lô F1, KCN Thăng Long 1, Kim Chung, Đông Anh, Hà Nội",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 30,
+          "industryV3Name": "Manufacturing",
+          "industryV3NameVI": "Sản xuất"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 28,
+        "jobFunctionV3Name": "Digital Transformation",
+        "jobFunctionV3NameVI": "Chuyển Đổi Số"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": null,
+      "services": [
+        {
+          "serviceCode": "TPM",
+          "startOn": "2026-12-14T16:31:39+07:00",
+          "expiredOn": "2027-01-13T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "BPM",
+          "startOn": "2026-12-14T16:31:39+07:00",
+          "expiredOn": "2027-01-13T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "JPMAI",
+          "startOn": "2026-12-14T16:31:39+07:00",
+          "expiredOn": "2027-01-13T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "20tr-30tr ₫/tháng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-12-15T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-16T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-17T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-17T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-18T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-19T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-20T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-20T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-21T12:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-23T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-26T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-29T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2027-01-01T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2027-01-04T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2027-01-07T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2027-01-10T17:00:00+07:00",
+          "serviceCode": "RD"
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": true,
+      "isBoldAndRedJob": true,
+      "isUrgentJob": false,
+      "isUrgentJobM": false,
+      "onlineOn": "2026-12-15T12:00:00+07:00",
+      "onlineOnText": "Cập nhật hôm nay",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "28 phút trước",
+      "visibilityDisplay": true,
+      "priorityOrder": "2026-12-15T12:00:00",
+      "priorityOrderText": "Cập nhật hôm nay",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 1,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "RD",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "VND",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": true,
+      "summary": null,
+      "applicantSignal": {
+        "value": "top5",
+        "badge": "Hãy là 1 trong 5 ứng viên đầu tiên",
+        "color": "#018607"
+      },
+      "isRefreshJob": true,
+      "isReposted": false,
+      "exposureStatus": "low_target",
+      "exposureStatusUpdatedOn": "2026-12-15T11:59:24+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "low_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T11:59:24+07:00",
+      "jobPriceVnd": 22660000,
+      "hasShuttle": true,
+      "shuttleText": "Có xe đưa đón",
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2142371,
+      "jobTitle": "Kỹ Sư QA QC",
+      "jobUrl": "https://www.vietnamworks.com/ky-su-qa-qc-1797304233135344305-2142371-jv",
+      "userId": 4088365,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/88/11006061.png",
+      "companyUrl": "",
+      "alias": "ky-su-qa-qc-1797304233135344305",
+      "createdOn": "2026-12-15T10:09:42+07:00",
+      "approvedOn": "2026-12-15T10:10:33+07:00",
+      "approvedOnText": "Đăng 2 giờ trước",
+      "prettyApprovedOn": "2 giờ trước",
+      "expiredOn": "2027-01-14T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Chi Nhánh Công Ty TNHH MTV BCA - Thăng Long Tại TP.HCM",
+      "companyId": 224216,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": true,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p>-    Phối hợp với Ban Chỉ huy công trường lập và triển khai kế hoạch quản lý chất lượng công trình, đảm bảo tuân thủ quy chuẩn kỹ thuật và yêu cầu của Chủ đầu tư.</p><p>-    Kiểm tra, kiểm soát chất lượng vật tư, thiết bị đầu vào;...",
+      "jobRequirement": "<p>- Trình độ: Tốt nghiệp Đại học trở lên.</p><p>- Chuyên môn: Kỹ sư Cơ khí, Kỹ thuật hoặc các chuyên ngành liên quan.</p><p>- Kinh nghiệm: Tối thiểu 05 năm kinh nghiệm trong lĩnh vực liên quan.</p><p>- Kỹ năng:</p><p>+ Sử dụng thành thạo tin học văn phòng, AutoCAD;</p><p>+ Giao tiếp tốt, có khả năng làm...",
+      "jobLevelId": 5,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 35000000,
+      "salaryMax": 35000000,
+      "salaryMin": 33000000,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 29,
+          "skillWeight": 100,
+          "skillName": "QC"
+        },
+        {
+          "skillId": 5,
+          "skillWeight": 100,
+          "skillName": "QA"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "<p>Mức lương thỏa thuận khi phỏng vấn: Lương cơ bản theo quy định và lương kinh doanh</p>"
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "<p>Chế độ BHXH, BHTN, BHYT theo quy định Nhà nước;</p>"
+        },
+        {
+          "benefitId": 3,
+          "benefitIconName": "fa-file-image-o",
+          "benefitName": "Paid Leave",
+          "benefitNameVI": "Nghỉ phép có lương",
+          "benefitValue": "<p>Được hưởng chế độ: Nghỉ mát, thưởng các ngày lễ, tết, tháng lương 13, sinh nhật…;</p>"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 271518,
+          "addressId": 170813,
+          "cityId": 51,
+          "districtId": 0,
+          "address": "Dự án NM Nhiệt Điện Long Phú 1, Sóc Trăng",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Soc Trang",
+          "cityNameVI": "Sóc Trăng"
+        },
+        {
+          "workingLocationId": 276506,
+          "addressId": 173850,
+          "cityId": 61,
+          "districtId": 0,
+          "address": "Cảng hàng không Quốc tế Phú Quốc, Đặc khu Tổ 2, Khu phố, Phú Quốc, An Giang, Việt Nam",
+          "geoLoc": {
+            "lat": 10.162823,
+            "lon": 103.998013
+          },
+          "cityName": "Kien Giang",
+          "cityNameVI": "Kiên Giang"
+        },
+        {
+          "workingLocationId": 276642,
+          "addressId": 173928,
+          "cityId": 15,
+          "districtId": 0,
+          "address": "Nhà Máy Nhiệt Điện Ô Môn, Phước Thới, Cần Thơ, Việt Nam",
+          "geoLoc": {
+            "lat": 10.131742,
+            "lon": 105.670527
+          },
+          "cityName": "Can Tho",
+          "cityNameVI": "Cần Thơ"
+        }
+      ],
+      "address": "",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 16,
+          "industryV3Name": "Electrical/Electronics",
+          "industryV3NameVI": "Điện/Điện tử"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 34,
+        "jobFunctionV3Name": "QA/QC/Software Testing",
+        "jobFunctionV3NameVI": "QA/QC/Software Testing"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": [
+        "isUrgentJobM"
+      ],
+      "services": [
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-12-15T10:10:33+07:00",
+          "expiredOn": "2027-01-14T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "TLM",
+          "startOn": "2026-12-15T10:10:33+07:00",
+          "expiredOn": "2026-12-30T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "33tr-35tr ₫/tháng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "isMobileHotJob": true,
+      "isMobileTopJob": true,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": true,
+      "onlineOn": "2026-12-15T10:10:33+07:00",
+      "onlineOnText": "Đăng 2 giờ trước",
+      "onlineOnTextColor": "#018607",
+      "onlineOnBgColor": "#EFF5EA",
+      "prettyOnlineOn": "2 giờ trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "2026-12-15T10:10:33",
+      "priorityOrderText": "Đăng 2 giờ trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 0,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "VND",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": true,
+      "summary": null,
+      "applicantSignal": {
+        "value": "first",
+        "badge": "Hãy là ứng viên đầu tiên",
+        "color": "#018607"
+      },
+      "isRefreshJob": false,
+      "isReposted": false,
+      "exposureStatus": "very_low_target",
+      "exposureStatusUpdatedOn": "2026-12-15T10:34:05+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "very_low_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T10:34:05+07:00",
+      "jobPriceVnd": 8800000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2139877,
+      "jobTitle": "Chuyên Viên IT/ IT Specialist",
+      "jobUrl": "https://www.vietnamworks.com/chuyen-vien-it-it-specialist-1796723558445281855-2139877-jv",
+      "userId": 7642849,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/d4/11307795.jpg",
+      "companyUrl": "",
+      "alias": "chuyen-vien-it-it-specialist-1796723558445281855",
+      "createdOn": "2026-12-08T16:38:29+07:00",
+      "approvedOn": "2026-12-08T16:52:38+07:00",
+      "approvedOnText": "Đăng 6 ngày trước",
+      "prettyApprovedOn": "6 ngày trước",
+      "expiredOn": "2027-01-07T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Bel Gà Việt Nam",
+      "companyId": 392017,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": false,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p>• Xây dựng lắp đặt, quản lý và duy trì hệ thống mạng nội bộ (LAN, WAN, Internet) tại văn phòng, trại và nhà máy.</p><p>• Đảm bảo hệ thống server, email, phần mềm và cơ sở dữ liệu hoạt động ổn định.</p><p>Thực hiện sao lưu dữ liệu định kỳ và đảm bảo khả năng...",
+      "jobRequirement": "<p><strong>Địa điểm làm việc:</strong> Văn phòng công ty TNHH BDH Việt Nam (Bel Gà Việt Nam) KCN Lộc Sơn, P. B’lao, T. Lâm Đồng</p><p><br></p><p><strong><em>Ngôn ngữ: Tiếng Anh nghe, nói, đọc, viết tốt, thành thạo</em></strong></p><p><br></p><p><strong>Bằng cấp: </strong>Cử nhân hoặc Thạc sĩ chuyên ngành Khoa học máy tính, Công nghệ thông tin, Kỹ thuật mạng hoặc...",
+      "jobLevelId": 5,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 0,
+      "salaryMax": 0,
+      "salaryMin": 0,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 1207619,
+          "skillWeight": 100,
+          "skillName": "IT System"
+        },
+        {
+          "skillId": 1001626,
+          "skillWeight": 100,
+          "skillName": "Cisco"
+        },
+        {
+          "skillId": 990193,
+          "skillWeight": 100,
+          "skillName": "IT Support"
+        },
+        {
+          "skillId": 1027166,
+          "skillWeight": 100,
+          "skillName": "Cisco"
+        },
+        {
+          "skillId": 267,
+          "skillWeight": 0,
+          "skillName": "Technical Support"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "<p>Lương thưởng</p>"
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "<p>Tham gia đầy đủ các chế độ Bảo hiệm theo quy định Nhà nước</p>"
+        },
+        {
+          "benefitId": 9,
+          "benefitIconName": "fa-plane",
+          "benefitName": "Travel Opportunities",
+          "benefitNameVI": "Cơ hội du lịch",
+          "benefitValue": "<p>Du lịch hằng năm</p>"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 241325,
+          "addressId": 148152,
+          "cityId": 36,
+          "districtId": 0,
+          "address": "KCN Lộc Sơn, P. B'Lao, TP Bảo Lộc, Lâm Đồng",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Lam Dong",
+          "cityNameVI": "Lâm Đồng"
+        },
+        {
+          "workingLocationId": 168414,
+          "addressId": 93842,
+          "cityId": 29,
+          "districtId": 0,
+          "address": "Ho Chi Minh, Vietnam",
+          "geoLoc": {
+            "lat": 10.746903,
+            "lon": 106.676292
+          },
+          "cityName": "Ho Chi Minh",
+          "cityNameVI": "Hồ Chí Minh"
+        }
+      ],
+      "address": "Tây Ninh",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 3,
+          "industryV3Name": "Agriculture/Forestry/Aquaculture",
+          "industryV3NameVI": "Nông nghiệp/Lâm nghiệp/Nuôi trồng thủy sản"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 31,
+        "jobFunctionV3Name": "IT Support/Help Desk",
+        "jobFunctionV3NameVI": "IT Support/Help Desk"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": null,
+      "services": [
+        {
+          "serviceCode": "TPM",
+          "startOn": "2026-12-08T16:52:38+07:00",
+          "expiredOn": "2027-01-07T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "JPMAI",
+          "startOn": "2026-12-08T16:52:38+07:00",
+          "expiredOn": "2027-01-07T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "Thương lượng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-12-15T10:00:00+07:00",
+          "serviceCode": "RW"
+        },
+        {
+          "refreshOn": "2026-12-22T10:00:00+07:00",
+          "serviceCode": "RW"
+        },
+        {
+          "refreshOn": "2026-12-22T17:00:00+07:00",
+          "serviceCode": "RJ"
+        },
+        {
+          "refreshOn": "2026-12-29T10:00:00+07:00",
+          "serviceCode": "RW"
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": true,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": false,
+      "onlineOn": "2026-12-15T10:00:00+07:00",
+      "onlineOnText": "Cập nhật hôm nay",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "2 giờ trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "2026-12-15T10:00:00",
+      "priorityOrderText": "Cập nhật hôm nay",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 0,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "RW",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": true,
+      "summary": null,
+      "applicantSignal": {
+        "value": "null",
+        "badge": "",
+        "color": ""
+      },
+      "isRefreshJob": true,
+      "isReposted": false,
+      "exposureStatus": "reach_target",
+      "exposureStatusUpdatedOn": "2026-12-15T12:03:44+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "reach_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T12:03:44+07:00",
+      "jobPriceVnd": 12890000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": true,
+      "shuttleCityIds": [],
+      "workingDays": "1111110"
+    }
+  ]
+}

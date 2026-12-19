@@ -1,0 +1,26 @@
+source_id: saramin
+enabled: true
+
+base_url: https://saramin.vn
+
+seed_urls:
+  - https://saramin.vn/viec-lam/tim-kiem
+
+policy:
+  live_enabled: false
+  allowed_domains:
+    - saramin.vn
+
+http:
+  connect_timeout_seconds: 5
+  read_timeout_seconds: 30
+  max_attempts: 3
+  request_delay_seconds: 3
+
+budget:
+  max_pages: 1
+  max_requests: 20
+  max_runtime_seconds: 1800
+
+options:
+  page_param: page

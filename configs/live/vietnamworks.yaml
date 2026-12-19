@@ -1,0 +1,145 @@
+source_id: vietnamworks
+# Blocked (HTTP 403) on 2026-12-19; re-enable only with the site's permission.
+enabled: false
+
+base_url: https://ms.vietnamworks.com
+
+seed_urls:
+  - https://ms.vietnamworks.com/job-search/v1.0/search
+
+policy:
+  live_enabled: true
+  allowed_domains:
+    - ms.vietnamworks.com
+
+http:
+  connect_timeout_seconds: 5
+  read_timeout_seconds: 30
+  max_attempts: 3
+  request_delay_seconds: 3
+
+budget:
+  max_pages: 1
+  max_requests: 2
+  max_runtime_seconds: 1800
+
+options:
+  search_body:
+    query: ""
+    filter:
+      - field: jobFunction
+        value: '[{"parentId":5,"childrenIds":[-1]}]'
+    hitsPerPage: 50
+    page: 0
+    retrieveFields:
+      - address
+      - alias
+      - applicantSignal
+      - approvedOn
+      - approvedOnText
+      - benefits
+      - canonical
+      - companyColor
+      - companyId
+      - companyLogo
+      - companyName
+      - companyProfile
+      - companySize
+      - companySizeId
+      - companySizeVI
+      - companyUrl
+      - createdOn
+      - durationDays
+      - expiredOn
+      - exposureStatus
+      - exposureStatusUpdatedOn
+      - exposureStatusUpdatedOnV2
+      - exposureStatusV2
+      - groupJobFunctionsV3
+      - hasShuttle
+      - highestDegreeId
+      - industries
+      - industriesV3
+      - isActive
+      - isAdrLiteJob
+      - isAnonymous
+      - isApproved
+      - isBoldAndRedJob
+      - isCompleted
+      - isMobileHotJob
+      - isMobileTopJob
+      - isOnline
+      - isRefreshJob
+      - isReposted
+      - isSalaryVisible
+      - isShowAge
+      - isShowContact
+      - isShowGender
+      - isShowLogo
+      - isShowLogoInSearch
+      - isShowMaritalStatus
+      - isShowNationality
+      - isShowNumberOfRecruits
+      - isTopPriority
+      - isTopPriorityM
+      - isTopPriorityV4
+      - isUnpaidDisable
+      - isUrgentJob
+      - isUrgentJobM
+      - isWorkingOnWeekend
+      - jobDescription
+      - jobFunctionsV3
+      - jobId
+      - jobLevel
+      - jobLevelId
+      - jobLevelVI
+      - jobPriceVnd
+      - jobRequirement
+      - jobTitle
+      - jobUrl
+      - languageId
+      - languageSelected
+      - languageSelectedId
+      - languageSelectedVI
+      - lastSyncedOn
+      - lastUpdatedOn
+      - locations
+      - nearestGeoLoc
+      - numOfApplications
+      - numberOfRecruits
+      - onlineOn
+      - onlineOnBgColor
+      - onlineOnText
+      - onlineOnTextColor
+      - onlineServiceCode
+      - prettyApprovedOn
+      - prettyOnlineOn
+      - prettySalary
+      - priorityOrder
+      - priorityOrderText
+      - profilePublishedSiteMask
+      - rangeAge
+      - redirectTo
+      - refreshInfo
+      - requiredCoverLetter
+      - requiredResume
+      - salary
+      - salaryCurrency
+      - salaryMax
+      - salaryMin
+      - salaryPeriodId
+      - salaryRangeId
+      - services
+      - shuttleCityIds
+      - shuttleText
+      - simpleServices
+      - skills
+      - summary
+      - topPriorityType
+      - topPriorityTypeV2
+      - typeWorkingId
+      - visibilityDisplay
+      - workingDays
+      - workingLocations
+      - workingOnWeekendText
+      - yearsOfExperience

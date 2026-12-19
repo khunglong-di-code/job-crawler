@@ -1,0 +1,1088 @@
+{
+  "meta": {
+    "code": 200,
+    "message": "Success",
+    "nbHits": 541,
+    "page": 1,
+    "nbPages": 11,
+    "hitsPerPage": 50,
+    "totalJobsText": "100+",
+    "searchId": "5e4e8100-81bb-47ba-afcc-3a8e680ab3a3",
+    "preferenceSource": "none"
+  },
+  "data": [
+    {
+      "jobId": 2131806,
+      "jobTitle": "Data Governance Manager",
+      "jobUrl": "https://www.vietnamworks.com/data-governance-manager-1794820802713547858-2131806-jv",
+      "userId": 735372,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/46/11025407.png",
+      "companyUrl": "",
+      "alias": "data-governance-manager-1794820802713547858",
+      "createdOn": "2026-11-16T16:08:10+07:00",
+      "approvedOn": "2026-11-16T16:15:10+07:00",
+      "approvedOnText": "Đăng 28 ngày trước",
+      "prettyApprovedOn": "28 ngày trước",
+      "expiredOn": "2026-12-16T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Công Ty Cổ Phần Chứng Khoán SSI",
+      "companyId": 17942,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": false,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p>Chúng tôi đang tìm kiếm Data Governance Manager nhằm xây dựng và phát triển năng lực quản trị dữ liệu đồng bộ, hiệu quả trên toàn hệ thống; bảo đảm dữ liệu được quản lý nhất quán, tin cậy, an toàn và tuân thủ, đồng thời khai thác tối đa giá trị dữ liệu,...",
+      "jobRequirement": "<p><strong>Yêu cầu trình độ và kinh nghiệm</strong></p><p><strong>Bắt buộc (Must-have)</strong></p><p>• Tốt nghiệp Đại học trở lên chuyên ngành Công nghệ thông tin, Khoa học máy tính, Hệ thống thông tin, Quản lý dữ liệu hoặc liên quan.</p><p>• Tối thiểu 7 năm kinh nghiệm trong quản lý dữ liệu, Data Governance, data platform hoặc lĩnh vực...",
+      "jobLevelId": 7,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 0,
+      "salaryMax": 0,
+      "salaryMin": 0,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 20439,
+          "skillWeight": 100,
+          "skillName": "Data Management"
+        },
+        {
+          "skillId": 1695130,
+          "skillWeight": 100,
+          "skillName": "Open Lakehouse (Trino- Iceberg/Delta)"
+        },
+        {
+          "skillId": 1695131,
+          "skillWeight": 100,
+          "skillName": "Access Control (Rbac/Abac- Masking)"
+        },
+        {
+          "skillId": 87246,
+          "skillWeight": 100,
+          "skillName": "Data Quality Assurance"
+        },
+        {
+          "skillId": 1001228,
+          "skillWeight": 0,
+          "skillName": "Data governance"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "Lương, thưởng cạnh tranh tương xứng với năng lực và kinh nghiệm làm việc."
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "Được tham gia các chương trình đào tạo của Công ty."
+        },
+        {
+          "benefitId": 15,
+          "benefitIconName": "fa-check-square-o",
+          "benefitName": "Others",
+          "benefitNameVI": "Khác",
+          "benefitValue": "Làm việc trong môi trường chuyên nghiệp, năng động"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 261672,
+          "addressId": 164125,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "Tòa văn phòng SSI, Số 1 Châu Văn Liêm, Phường Từ Liêm, Hà Nội",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        }
+      ],
+      "address": "Tòa văn phòng SSI, Số 1 Châu Văn Liêm, Phường Từ Liêm, Hà Nội",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 43,
+          "industryV3Name": "Securities",
+          "industryV3NameVI": "Chứng khoán"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 27,
+        "jobFunctionV3Name": "Data Engineer/Data Analyst/AI",
+        "jobFunctionV3NameVI": "Data Engineer/Data Analyst/AI"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Manager",
+      "jobLevelVI": "Trưởng phòng",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": [
+        "isUrgentJobM"
+      ],
+      "services": [
+        {
+          "serviceCode": "TPM",
+          "startOn": "2026-11-16T16:15:10+07:00",
+          "expiredOn": "2026-12-16T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "JPMAI",
+          "startOn": "2026-11-16T16:15:10+07:00",
+          "expiredOn": "2026-12-16T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "Thương lượng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-11-24T11:34:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-08T11:34:00+07:00",
+          "serviceCode": ""
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": true,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": true,
+      "onlineOn": "2026-12-08T11:34:00+07:00",
+      "onlineOnText": "Đăng 28 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "7 ngày trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "2026-12-08T11:34:00",
+      "priorityOrderText": "Đăng 28 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 1,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": true,
+      "summary": null,
+      "isRefreshJob": false,
+      "isReposted": false,
+      "exposureStatus": "very_low_target",
+      "exposureStatusUpdatedOn": "2026-12-15T11:37:43+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "very_low_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T11:37:43+07:00",
+      "jobPriceVnd": 10850000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2137167,
+      "jobTitle": "Embedded Software Engineer (MCU, RTOS)",
+      "jobUrl": "https://www.vietnamworks.com/embedded-software-engineer-mcu-rtos-1796096477881841884-2137167-jv",
+      "userId": 4493076,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/10/11366613.png",
+      "companyUrl": "",
+      "alias": "embedded-software-engineer-mcu-rtos-1796096477881841884",
+      "createdOn": "2026-12-01T10:36:40+07:00",
+      "approvedOn": "2026-12-01T10:41:17+07:00",
+      "approvedOnText": "Đăng 14 ngày trước",
+      "prettyApprovedOn": "14 ngày trước",
+      "expiredOn": "2026-12-31T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "LG Electronics Development Vietnam Company Limited",
+      "companyId": 249615,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": true,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p>Roles &amp; Responsibility</p><p>As a member of application engineering team in LGEDV VHA, your roles &amp; responsibilities will be</p><p>as follows:</p><p>- Work with the local engineering team, product managers, and program managers at VHA</p><p>and remote locations (Korea) to build and ship embedded system applications.</p><p>- As a member of application team, design software module, implement, test &amp;...",
+      "jobRequirement": "<p>- Bachelor&#39;s (or higher) degree in computer science, Electrical Engineering or equivalent practical experience.</p><p>- Experience in embedded software development using C/C++</p><p>- Minimum 2 years of experienced working with MCU (UART, SPI, I2C, ADC/DAC, PWM, Timer, Interrupt...) or RTOS (BSP, HAL driver, task scheduling, multiple process, kernel/user space, RPC, IPC... ).</p><p>- Fluent Git, experience with...",
+      "jobLevelId": 5,
+      "languageSelectedId": 3,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 2000,
+      "salaryMax": 2000,
+      "salaryMin": 700,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 914156,
+          "skillWeight": 100,
+          "skillName": "Embedded Programming C++"
+        },
+        {
+          "skillId": 563960,
+          "skillWeight": 100,
+          "skillName": "Effective Teamwork"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 1,
+          "benefitIconName": "fa-dollar",
+          "benefitName": "Bonus",
+          "benefitNameVI": "Thưởng",
+          "benefitValue": "Total remuneration package: **UP TO 16.5 MONTHS OF SALARY;**"
+        },
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "Premium health care & accident insurance;"
+        },
+        {
+          "benefitId": 3,
+          "benefitIconName": "fa-file-image-o",
+          "benefitName": "Paid Leave",
+          "benefitNameVI": "Nghỉ phép có lương",
+          "benefitValue": "<p>12 days of annual leave &amp; **ADDITIONAL 6 DAYS OF COMPANY HOLIDAYS;**</p>"
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "Support fee to get TOEIC & technical certifications (ISTQB, Agile Scrum...);"
+        },
+        {
+          "benefitId": 7,
+          "benefitIconName": "fa-laptop",
+          "benefitName": "Laptop",
+          "benefitNameVI": "Máy tính xách tay",
+          "benefitValue": "<p>LG Gram</p>"
+        },
+        {
+          "benefitId": 9,
+          "benefitIconName": "fa-plane",
+          "benefitName": "Travel Opportunities",
+          "benefitNameVI": "Cơ hội du lịch",
+          "benefitValue": "On-site & training opportunities abroad;"
+        },
+        {
+          "benefitId": 10,
+          "benefitIconName": "fa-glass",
+          "benefitName": "Team Activities",
+          "benefitNameVI": "Hoạt động nhóm",
+          "benefitValue": "Company trip, sporty clubs (zumba, football, pingpong, badminton,...);\nMonthly budget for team activities, etc.;"
+        },
+        {
+          "benefitId": 12,
+          "benefitIconName": "fa-coffee",
+          "benefitName": "Canteen",
+          "benefitNameVI": "Căn-tin",
+          "benefitValue": "Support for lunch and other **ALLOWANCES** (Coding Expert, Technical leader, phone...);"
+        },
+        {
+          "benefitId": 15,
+          "benefitIconName": "fa-check-square-o",
+          "benefitName": "Others",
+          "benefitNameVI": "Khác",
+          "benefitValue": "**HYBRID WORKING:** Employees can split time between working in the office and working from home;\n5 working days/week: Mon – Fri with **FLEXIBLE WORKING TIME;**\nAnnual salary review;"
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 263017,
+          "addressId": 165120,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "17F - 21F Office Lobby, Lotte Mall West Lake, 272 Vo Chi Cong, Tay Ho, Hanoi, Vietnam",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        }
+      ],
+      "address": "Tòa Lotte Mall 272 Võ Chí Công, Phường Phú Thượng, Quận Tây Hồ, Hà Nội",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 16,
+          "industryV3Name": "Electrical/Electronics",
+          "industryV3NameVI": "Điện/Điện tử"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 36,
+        "jobFunctionV3Name": "Software Developer",
+        "jobFunctionV3NameVI": "Phần Mềm Máy Tính"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Bất kỳ",
+      "languageSelected": "Any",
+      "simpleServices": null,
+      "services": [
+        {
+          "serviceCode": "TPM",
+          "startOn": "2026-12-01T10:41:17+07:00",
+          "expiredOn": "2026-12-31T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-12-01T10:41:17+07:00",
+          "expiredOn": "2026-12-31T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "$ 700-2,000 /tháng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-12-02T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-03T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-04T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-05T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-06T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-07T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-08T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-09T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-10T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-11T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-12T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-13T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-14T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-15T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-16T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-17T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-18T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-19T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-20T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-21T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-22T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-23T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-24T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-25T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-26T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-27T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-28T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-29T17:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-12-30T17:00:00+07:00",
+          "serviceCode": "RD"
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": true,
+      "isBoldAndRedJob": false,
+      "isUrgentJob": false,
+      "isUrgentJobM": false,
+      "onlineOn": "2026-12-14T17:00:00+07:00",
+      "onlineOnText": "Đăng 14 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "19 giờ trước",
+      "visibilityDisplay": false,
+      "priorityOrder": "2026-12-14T17:00:00",
+      "priorityOrderText": "Đăng 14 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 1,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 3,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "RD",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": false,
+      "isTopPriorityM": true,
+      "summary": null,
+      "isRefreshJob": true,
+      "isReposted": false,
+      "exposureStatus": "low_target",
+      "exposureStatusUpdatedOn": "2026-12-15T09:37:32+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "low_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T09:37:32+07:00",
+      "jobPriceVnd": 20650000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    },
+    {
+      "jobId": 2119901,
+      "jobTitle": "SAP Consultant (FICO/PP/SD/SCM/EWM)",
+      "jobUrl": "https://www.vietnamworks.com/sap-consultant-fico-pp-sd-scm-ewm-1794813413424848065-2119901-jv",
+      "userId": 4718885,
+      "companyLogo": "https://images.vietnamworks.com/pictureofcompany/77/10942065.png",
+      "companyUrl": "",
+      "alias": "sap-consultant-fico-pp-sd-scm-ewm-1794813413424848065",
+      "createdOn": "2026-10-15T14:14:17+07:00",
+      "approvedOn": "2026-11-16T14:16:38+07:00",
+      "approvedOnText": "Đăng lại 28 ngày trước",
+      "prettyApprovedOn": "28 ngày trước",
+      "expiredOn": "2026-12-16T23:59:59+07:00",
+      "lastUpdatedOn": "",
+      "lastSyncedOn": "",
+      "companyName": "Citek Technology Joint-Stock Company",
+      "companyId": 264405,
+      "companyProfile": "",
+      "companySizeId": 0,
+      "createdBy": 0,
+      "isOnline": null,
+      "isActive": null,
+      "isApproved": null,
+      "isUnpaidDisable": 0,
+      "isCompleted": null,
+      "isAnonymous": false,
+      "isSalaryVisible": false,
+      "isShowLogo": true,
+      "isShowLogoInSearch": false,
+      "jobDescription": "<p><strong>The opening is for multiple roles and numbers of ERP Consultant for module:</strong></p><p>• Implement SAP S4/HANA modules (FICO/PP/SD/SCM/EWM) according to the requirements of each project.</p><p>• Participate in the full cycle of new deployment projects, or participate in projects that Citek is implementing for domestic or foreign customers.</p><p>• Perform the main tasks in the projects:...",
+      "jobRequirement": "<p><strong>Must have</strong></p><p>- At least 2 years of experience in ERP (SAP S/4HANA, SAP B1, Oracle…).</p><p>- At least 2 years of experience in a similar position on FICO/PP/SD/SCM/EWM Modules.</p><p>- Involved in at least 2 full cycle projects.</p><p>- English: TOEIC 750+/ IELTS 6.0+ or equivalent qualifications.</p><p>- Graduated from university majoring in Finance, Accounting, Business Administration, Logistic,...",
+      "jobLevelId": 5,
+      "languageSelectedId": 2,
+      "redirectTo": "",
+      "requiredCoverLetter": 0,
+      "salary": 0,
+      "salaryMax": 0,
+      "salaryMin": 0,
+      "typeWorkingId": 1,
+      "skills": [
+        {
+          "skillId": 1112751,
+          "skillWeight": 100,
+          "skillName": "SAP CO"
+        },
+        {
+          "skillId": 919235,
+          "skillWeight": 100,
+          "skillName": "SAP FICO"
+        },
+        {
+          "skillId": 1026196,
+          "skillWeight": 100,
+          "skillName": "SAP Consultant"
+        },
+        {
+          "skillId": 1142856,
+          "skillWeight": 100,
+          "skillName": "ERP Consultant"
+        },
+        {
+          "skillId": 996318,
+          "skillWeight": 100,
+          "skillName": "SAP FI"
+        }
+      ],
+      "benefits": [
+        {
+          "benefitId": 2,
+          "benefitIconName": "fa-user-md",
+          "benefitName": "Healthcare Plan",
+          "benefitNameVI": "Chăm sóc sức khoẻ",
+          "benefitValue": "Participating in comprehensive Citek care insurance. Annual medical examination."
+        },
+        {
+          "benefitId": 4,
+          "benefitIconName": "fa-graduation-cap",
+          "benefitName": "Training",
+          "benefitNameVI": "Đào tạo",
+          "benefitValue": "Participate in the training program to improve knowledge about SAP ERP, B2B, and techniques."
+        },
+        {
+          "benefitId": 9,
+          "benefitIconName": "fa-plane",
+          "benefitName": "Travel Opportunities",
+          "benefitNameVI": "Cơ hội du lịch",
+          "benefitValue": "Annual domestic or international travel."
+        },
+        {
+          "benefitId": 10,
+          "benefitIconName": "fa-glass",
+          "benefitName": "Team Activities",
+          "benefitNameVI": "Hoạt động nhóm",
+          "benefitValue": "Opportunity to work on global projects of fast-developing companies and be a part of innovation, big SAP projects."
+        },
+        {
+          "benefitId": 15,
+          "benefitIconName": "fa-check-square-o",
+          "benefitName": "Others",
+          "benefitNameVI": "Khác",
+          "benefitValue": "Young, dynamic, and friendly working environment."
+        }
+      ],
+      "workingLocations": [
+        {
+          "workingLocationId": 219123,
+          "addressId": 131476,
+          "cityId": 29,
+          "districtId": 0,
+          "address": "73-75, 41 Street, Van Phuc City, Hiep Binh Phuoc, Thu Duc City, Ho Chi Minh",
+          "geoLoc": {
+            "lat": 10.823099,
+            "lon": 106.629664
+          },
+          "cityName": "Ho Chi Minh",
+          "cityNameVI": "Hồ Chí Minh"
+        },
+        {
+          "workingLocationId": 256327,
+          "addressId": 159973,
+          "cityId": 24,
+          "districtId": 0,
+          "address": "16th Floor, Detech Tower 8 Ton That Thuyet Street, Cau Giay Ward, Hanoi, Vietnam ",
+          "geoLoc": {
+            "lat": 0,
+            "lon": 0
+          },
+          "cityName": "Ha Noi",
+          "cityNameVI": "Hà Nội"
+        }
+      ],
+      "address": "No.75, Street 41, Van Phuc Urban Area, Hiep Binh Phuoc Ward, City. Thu Duc, HCMC.",
+      "industries": [
+        {
+          "industryId": 0,
+          "industryName": "",
+          "industryNameVI": ""
+        }
+      ],
+      "industriesV3": [
+        {
+          "industryV3Id": 25,
+          "industryV3Name": "IT Software/SaaS",
+          "industryV3NameVI": "Phần Mềm CNTT/Dịch vụ Phần mềm"
+        }
+      ],
+      "jobFunctionsV3": {
+        "jobFunctionV3Id": 25,
+        "jobFunctionV3Name": "Business/System Analysis",
+        "jobFunctionV3NameVI": "Phân Tích Kinh Doanh/Phân Tích Hệ Thống"
+      },
+      "groupJobFunctionsV3": {
+        "groupJobFunctionV3Id": 5,
+        "groupJobFunctionV3Name": "Information Technology/Telecommunications",
+        "groupJobFunctionV3NameVI": "Công Nghệ Thông Tin/Viễn Thông"
+      },
+      "jobLevel": "Experienced (non-manager)",
+      "jobLevelVI": "Nhân viên",
+      "languageId": 0,
+      "locations": null,
+      "canonical": "",
+      "isShowContact": null,
+      "salaryRangeId": 0,
+      "requiredResume": false,
+      "companySize": "",
+      "companySizeVI": "",
+      "languageSelectedVI": "Tiếng Anh",
+      "languageSelected": "English",
+      "simpleServices": [
+        "isUrgentJobM"
+      ],
+      "services": [
+        {
+          "serviceCode": "TP",
+          "startOn": "2026-10-15T14:45:51+07:00",
+          "expiredOn": "2026-12-16T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "BPM",
+          "startOn": "2026-10-15T14:45:51+07:00",
+          "expiredOn": "2026-12-16T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "JPM",
+          "startOn": "2026-10-15T14:45:51+07:00",
+          "expiredOn": "2026-12-16T23:59:59+07:00"
+        },
+        {
+          "serviceCode": "TH",
+          "startOn": "2026-11-16T14:45:51+07:00",
+          "expiredOn": "2026-12-16T23:59:59+07:00"
+        }
+      ],
+      "prettySalary": "Thương lượng",
+      "durationDays": 0,
+      "numOfApplications": 0,
+      "refreshInfo": [
+        {
+          "refreshOn": "2026-10-16T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-17T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-18T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-19T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-20T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-21T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-22T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-23T11:34:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-10-23T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-24T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-25T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-26T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-27T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-28T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-29T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-30T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-10-31T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-01T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-02T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-03T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-04T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-05T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-06T11:34:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-06T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-07T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-08T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-09T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-10T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-11T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-12T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-13T15:00:00+07:00",
+          "serviceCode": "RD"
+        },
+        {
+          "refreshOn": "2026-11-17T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-18T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-19T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-20T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-21T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-22T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-23T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-24T11:34:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-24T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-25T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-26T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-27T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-28T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-29T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-11-30T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-01T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-02T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-03T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-04T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-05T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-06T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-07T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-08T11:34:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-08T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-09T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-10T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-11T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-12T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-13T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-14T15:00:00+07:00",
+          "serviceCode": ""
+        },
+        {
+          "refreshOn": "2026-12-15T15:00:00+07:00",
+          "serviceCode": ""
+        }
+      ],
+      "isMobileHotJob": true,
+      "isMobileTopJob": false,
+      "isBoldAndRedJob": true,
+      "isUrgentJob": false,
+      "isUrgentJobM": true,
+      "onlineOn": "2026-12-14T15:00:00+07:00",
+      "onlineOnText": "Đăng lại 28 ngày trước",
+      "onlineOnTextColor": "#333333",
+      "onlineOnBgColor": "#F1F2F4",
+      "prettyOnlineOn": "21 giờ trước",
+      "visibilityDisplay": true,
+      "priorityOrder": "2026-12-14T15:00:00",
+      "priorityOrderText": "Đăng lại 28 ngày trước",
+      "nearestGeoLoc": null,
+      "profilePublishedSiteMask": 0,
+      "companyColor": "",
+      "yearsOfExperience": 0,
+      "highestDegreeId": 0,
+      "rangeAge": "Không hiển thị",
+      "isShowAge": 0,
+      "isShowNationality": 0,
+      "isShowGender": 0,
+      "isShowMaritalStatus": 0,
+      "numberOfRecruits": 1,
+      "isShowNumberOfRecruits": 0,
+      "onlineServiceCode": "",
+      "salaryPeriodId": 1,
+      "salaryCurrency": "USD",
+      "isAdrLiteJob": false,
+      "isTopPriority": true,
+      "isTopPriorityM": false,
+      "summary": null,
+      "isRefreshJob": true,
+      "isReposted": true,
+      "exposureStatus": "low_target",
+      "exposureStatusUpdatedOn": "2026-12-15T11:15:57+07:00",
+      "isTopPriorityV4": true,
+      "topPriorityType": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "topPriorityTypeV2": [
+        "tp_customer_buy_top_priority_service"
+      ],
+      "exposureStatusV2": "low_target",
+      "exposureStatusUpdatedOnV2": "2026-12-15T11:15:57+07:00",
+      "jobPriceVnd": 17240000,
+      "hasShuttle": false,
+      "isWorkingOnWeekend": false,
+      "workingOnWeekendText": "Nghỉ T7-CN",
+      "shuttleCityIds": [],
+      "workingDays": "1111100"
+    }
+  ]
+}

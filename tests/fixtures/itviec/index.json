@@ -1,0 +1,49 @@
+[
+  {
+    "url": "https://itviec.com/it-jobs",
+    "file": "listing_p1.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs?page=2",
+    "file": "listing_p2.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/3d-game-application-developer-unity-c-incepit-1930",
+    "file": "detail_1930.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/middle-to-senior-data-analyst-saas-us-product-flodesk-4832",
+    "file": "detail_4832.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/senior-platform-engineer-credit-os-typescript-react-on-panel-pty-ltd-0302",
+    "file": "detail_0302.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/advisor-it-quality-engineering-techcombank-0109",
+    "file": "detail_0109.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/principal-it-security-engineer-security-architecture-hsc-0010",
+    "file": "detail_0010.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/middle-project-manager-tpisoftware-co-ltd-4826",
+    "file": "detail_4826.html"
+  },
+  {
+    "url": "https://itviec.com/it-jobs/synthetic-up-to-net-9001",
+    "file": "synthetic_up_to_net.html",
+    "synthetic": true
+  },
+  {
+    "url": "https://itviec.com/it-jobs/synthetic-negotiable-9002",
+    "file": "synthetic_negotiable.html",
+    "synthetic": true
+  },
+  {
+    "url": "https://itviec.com/it-jobs/synthetic-no-jsonld-9003",
+    "file": "synthetic_no_jsonld.html",
+    "synthetic": true
+  }
+]

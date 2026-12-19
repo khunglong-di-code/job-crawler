@@ -12,10 +12,26 @@ services:
       - crawler-state:/app/var/state
     networks:
       - crawler-network
+  minio:
+    image: cgr.dev/chainguard/minio:latest
+    container_name: crawler-minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ACCESS_KEY}
+      MINIO_ROOT_PASSWORD: ${MINIO_SECRET_KEY}
+    ports:
+      - "127.0.0.1:19000:9000"
+      - "127.0.0.1:19001:9001"
+    volumes:
+      - minio-data:/data
+    networks:
+      - crawler-network
 
 volumes:
   crawler-state:
-
+  minio-data:
 networks:
   crawler-network:
     driver: bridge
+
+  

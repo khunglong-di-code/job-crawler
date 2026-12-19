@@ -1,0 +1,27 @@
+source_id: joboko
+enabled: true
+
+base_url: https://vn.joboko.com
+
+seed_urls:
+  - https://vn.joboko.com/jobs?ind=124&p=1
+
+policy:
+  live_enabled: true
+  allowed_domains:
+    - vn.joboko.com
+
+http:
+  connect_timeout_seconds: 5
+  read_timeout_seconds: 30
+  max_attempts: 3
+  request_delay_seconds: 3
+
+budget:
+  max_pages: 5
+  max_requests: 100
+  max_runtime_seconds: 3600
+  stop_after_old_pages: 2
+
+options:
+  page_param: p

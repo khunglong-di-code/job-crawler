@@ -1,0 +1,16 @@
+{
+  "source_job_id": "4832",
+  "canonical_url": "https://itviec.com/it-jobs/middle-to-senior-data-analyst-saas-us-product-flodesk-4832",
+  "title": "Middle to Senior Data Analyst SaaS, US product",
+  "company_name": "Flodesk",
+  "salary_raw": "1,500 - 4,000 USD",
+  "currency_raw": "USD",
+  "period_raw": "MONTH",
+  "salary_min": 1500,
+  "salary_max": 4000,
+  "locations_count": 1,
+  "date_posted": "2026-11-27",
+  "valid_through": "2027-01-01",
+  "experience_raw": "{\"@type\": \"OccupationalExperienceRequirements\", \"monthsOfExperience\": 37}",
+  "employment_type_raw": "FULL_TIME"
+}
