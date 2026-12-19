@@ -4,6 +4,11 @@ Newest entries first. Every task adds an entry before it is reported as done
 (see section 9 of `AGENT.md`): problem, what changed and why, how it was
 verified, what is left, what to check first.
 
+## 2026-12-19 · Repository README
+
+- Renamed the root SYSTEM_DESIGN.md to README.md for GitHub and removed its ignore rule. Preserved the old local README in ignored scratch/README-before-rename.md.
+- cmp confirmed both the backup and the renamed file match their originals. No runtime changes or pytest run. Check GitHub rendering after the user pushes.
+
 ## 2026-12-19 · Rename shared DAG file
 
 - The ITviec filename obscured multi-source daily and backfill generation. Renamed it to dags/crawler_dags.py and updated tests/unit/test_dags.py and docs/SYSTEM_DESIGN.md links. Historical reports retain the original path.
